@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.6rem;
+  font-family: sans-serif;
+  line-height: 1.4;
+  background-color: #f5f5f5;
+  color: #4b5563;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  margin-top: 5rem;
+  background-color: #fff;
+  padding: 2rem;
+  box-shadow: 0 0.5rem 3rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.header {
+  /* margin-bottom: 2rem; */
+  color: #000;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+h2 {
+  font-size: 3rem;
+  text-transform: uppercase;
+  color: #111827;
+}
+
+.priority-badge {
+  color: #111827;
+  font-weight: 500;
+  display: flex;
+  gap: 0.5rem;
+  /* justify-content: center; */
+  align-self: center;
+}
+
+.priority-badge::before {
+  content: "";
+  min-width: 1.8rem;
+  max-height: 1.8rem;
+  background-color: red;
+  border-radius: 100%;
+  margin-top: 0.2rem;
+}
+
+.description {
+  color: #4b5563;
+  font-size: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+form {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+time {
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.status {
+  border-radius: 0.5rem;
+  text-transform: capitalize;
+  color: #111827;
+  margin-bottom: 2rem;
+}
+
+.pending {
+  color: #6b7280;
+}
+
+.done {
+  color: #10b981;
+}
+
+ul {
+  list-style-type: none;
+  /* background-color: #e5e7eb; */
+  font-size: 1.7rem;
+  padding-inline: 1rem;
+  color: #374151;
+  margin-bottom: 2rem;
+  text-transform: capitalize;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h5 {
+  font-size: 1.8rem;
+}
+
+.test-todo-edit-button,
+.test-todo-delete-button {
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+  text-transform: capitalize;
+}
+
+.test-todo-edit-button {
+  background-color: #3b82f6;
+  color: #fff;
+  padding: 0.2rem 0.5rem;
+}
+.test-todo-delete-button {
+  background-color: #ef4444;
+  color: white;
+  padding: 0.2rem 0.5rem;
+}
+
+@media (max-width: 37.5em) {
+  .header {
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    grid-row: 1;
+    grid-column: 1 / -1;
+  }
+
+  form {
+    grid-row: 2;
+  }
+}
